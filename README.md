@@ -1,39 +1,82 @@
+<div align="center">
 
-<img align="right" alt="Clara-pic" height="150" style="border-radius:50px;" src="https://cdn.discordapp.com/attachments/833794253712523285/943587337194053662/ezgif.com-gif-maker.gif?width=676&height=676">
+<!-- Animated Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c5ce7,100:38bdae&height=200&section=header&text=Clara%20Rodrigues&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Mobile%20Developer&descAlignY=58&descSize=20&animation=fadeIn" alt="Clara Rodrigues Header" />
 
-# ✨ Hi, welcome to my GitHub profile! 
+<!-- Animated Typing Banner -->
+<a href="https://github.com/Clara-Ro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+modern+Web+UIs+with+React+%26+TypeScript;Crafting+cross-platform+Mobile+apps+with+Flutter+%26+Dart;Turning+Figma+designs+into+responsive+experiences" alt="Typing SVG" />
+</a>
 
-I'm Clara, a passionate development with a strong interest in Mobile and Front-end. I believe in the power of technology to solve real-world problems and am constantly exploring new ideas and innovations.
+<br />
 
-On this GitHub profile, you'll find a collection of my projects and contributions that reflect my skills, knowledge, and experiences. I'm particularly focused on React and Flutter.
+<!-- Recruiter Quick Links -->
+<p align="center">
+  <a href="https://portfolio-clara-ro.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/clara-rodrigues-dos-santos-696074203/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:lara.rhee.gree@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
-In addition to coding, I'm also passionate about music and anime. I believe in maintaining a healthy work-life balance and find inspiration in various creative outlets. You might find occasional projects related to music and anime on my profile too!
-
-
-# 💻 Tech Stack
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-# 💫 Socials
-<div>
-  <a href = "mailto:lara.rhee.gree@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/clara-rodrigues-dos-santos-696074203/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
-  <a href="https://wa.me/5588993783143" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>  
 </div>
 
-# 👩‍💻 Github Stats
+---
+
+## ✨ About Me
+
+I'm **Clara**, a **Frontend & Mobile Developer** focused on building clean, responsive, and user-centered interfaces with **React** and **Flutter**.
+I enjoy bridging design and engineering to turn ideas and prototypes into fast, accessible products for web and mobile.
+
+```ts
+const clara = {
+  role: "Frontend & Mobile Developer",
+  coreFocus: ["React", "TypeScript", "Flutter", "Dart"],
+  uiUx: ["Figma", "Material UI", "Responsive Design"],
+  beyondCode: ["Music 🎧", "Anime ✨"],
+  goal: "Building impactful interfaces that feel great to use"
+};
+```
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
-  <a href="https://github.com/Clara-Ro">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Clara-Ro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Clara-Ro&layout=compact&langs_count=7&theme=tokyonight"/>
+
+| Category | Technologies |
+| :---: | :---: |
+| **Frontend & UI** | <br /><img src="https://skillicons.dev/icons?i=react,ts,js,html,css,materialui&theme=dark" alt="Frontend & UI" /><br /><br /> |
+| **Mobile** | <br /><img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Mobile" /><br /><br /> |
+| **Backend, DB & Tools** | <br /><img src="https://skillicons.dev/icons?i=firebase,mysql,figma,git,github,postman,notion&theme=dark" alt="Backend, Database and Tools" /><br /><br /> |
 
 </div>
-  
-  ##
 
-![Snake animation](https://github.com/Clara-Ro/Clara-Ro/blob/output/github-contribution-grid-snake.svg)
+---
 
-Thank you for visiting my GitHub profile. Feel free to explore my repositories and don't hesitate to reach out if you have any questions, suggestions, or opportunities for collaboration. Let's connect and build amazing things together!
+## 🕹️ Contribution Activity
 
-Happy coding! 🚀
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Clara-Ro/Clara-Ro/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Clara-Ro/Clara-Ro/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Clara-Ro/Clara-Ro/output/pacman-contribution-graph.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+*Thanks for stopping by! Always open to new opportunities, collaborations, and interesting Frontend & Mobile projects.*
+
+<!-- Animated Wave Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdae,50:6c5ce7,100:1a1b27&height=120&section=footer&animation=fadeIn" alt="Footer Wave" />
+
+</div>
