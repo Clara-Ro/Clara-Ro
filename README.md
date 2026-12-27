@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c5ce7,100:38bdae&height=200&section=header&text=Clara%20Rodrigues&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Mobile%20Developer&descAlignY=58&descSize=20&animation=fadeIn" alt="Clara Rodrigues Header" />
+<img width="100%" src="./assets/header.svg" alt="Clara Rodrigues Header" />
 
 <!-- Animated Typing Banner -->
 <a href="https://github.com/Clara-Ro">
@@ -12,15 +12,7 @@
 
 <!-- Recruiter Quick Links -->
 <p align="center">
-  <a href="https://portfolio-clara-ro.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/clara-rodrigues-dos-santos-696074203/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:lara.rhee.gree@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
+  <a href="https://portfolio-clara-ro.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/clara-rodrigues-dos-santos-696074203/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:lara.rhee.gree@gmail.com"><img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 </div>
@@ -77,6 +69,6 @@ const clara = {
 *Thanks for stopping by! Always open to new opportunities, collaborations, and interesting Frontend & Mobile projects.*
 
 <!-- Animated Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdae,50:6c5ce7,100:1a1b27&height=120&section=footer&animation=fadeIn" alt="Footer Wave" />
+<img width="100%" src="./assets/footer.svg" alt="Footer Wave" />
 
 </div>
