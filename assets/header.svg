@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b27" />
+      <stop offset="50%" stop-color="#6c5ce7" />
+      <stop offset="100%" stop-color="#38bdae" />
+    </linearGradient>
+    <linearGradient id="wave-soft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#1a1b27" stop-opacity="0.32" />
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="1200" height="220" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .wave-back {
+      animation: drift-back 10s ease-in-out infinite alternate;
+      transform-origin: center;
+    }
+    .wave-front {
+      animation: drift-front 7s ease-in-out infinite alternate;
+      transform-origin: center;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 52px;
+      font-weight: 700;
+      fill: #ffffff;
+      animation: fade-up 0.9s ease-out both;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 21px;
+      font-weight: 500;
+      fill: #e2e8f0;
+      letter-spacing: 0.08em;
+      animation: fade-up 1.15s ease-out both;
+    }
+    @keyframes drift-back {
+      0% { transform: translateX(-24px) translateY(0px); }
+      100% { transform: translateX(24px) translateY(6px); }
+    }
+    @keyframes drift-front {
+      0% { transform: translateX(20px) translateY(0px); }
+      100% { transform: translateX(-20px) translateY(-5px); }
+    }
+    @keyframes fade-up {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <g clip-path="url(#rounded)">
+    <path class="wave-back" fill="url(#wave-soft)" d="M-80,0 L1280,0 L1280,152 C1080,210 880,115 620,168 C380,216 170,130 -80,175 Z" />
+    <path class="wave-front" fill="url(#bg-grad)" d="M-80,0 L1280,0 L1280,142 C1060,198 860,104 600,154 C360,198 150,118 -80,162 Z" />
+    <path fill="#ffffff" fill-opacity="0.06" d="M-80,0 L1280,0 L1280,72 C980,120 760,20 460,68 C220,106 40,56 -80,82 Z" />
+
+    <text x="600" y="92" text-anchor="middle" class="title">Clara Rodrigues</text>
+    <text x="600" y="130" text-anchor="middle" class="subtitle">Frontend &amp; Mobile Developer</text>
+  </g>
+</svg>
