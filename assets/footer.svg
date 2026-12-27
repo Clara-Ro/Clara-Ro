@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" fill="none">
+  <defs>
+    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdae" />
+      <stop offset="50%" stop-color="#6c5ce7" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+    <linearGradient id="footer-soft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a1b27" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.28" />
+    </linearGradient>
+    <clipPath id="footer-clip">
+      <rect x="0" y="0" width="1200" height="120" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .f-wave-back {
+      animation: f-drift-back 9s ease-in-out infinite alternate;
+    }
+    .f-wave-front {
+      animation: f-drift-front 6.5s ease-in-out infinite alternate;
+    }
+    @keyframes f-drift-back {
+      0% { transform: translateX(-22px) translateY(0px); }
+      100% { transform: translateX(22px) translateY(-5px); }
+    }
+    @keyframes f-drift-front {
+      0% { transform: translateX(18px) translateY(0px); }
+      100% { transform: translateX(-18px) translateY(4px); }
+    }
+  </style>
+
+  <g clip-path="url(#footer-clip)">
+    <path class="f-wave-back" fill="url(#footer-soft)" d="M-80,120 L1280,120 L1280,46 C1050,4 850,86 600,40 C350,-4 140,76 -80,36 Z" />
+    <path class="f-wave-front" fill="url(#footer-grad)" d="M-80,120 L1280,120 L1280,58 C1040,18 820,94 580,52 C340,12 130,84 -80,48 Z" />
+  </g>
+</svg>
